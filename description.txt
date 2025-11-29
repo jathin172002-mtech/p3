@@ -1,0 +1,11 @@
+Project: Online Bookstore Landing Page
+? Description (8 Lines)
+
+This project is a clean and modern landing page for an online bookstore.
+It showcases a hero section, featured books, and a simple navigation bar.
+The design highlights readability and minimalism using soft colors and spacing.
+A “Buy Now” button is included to simulate call-to-action behavior.
+This project helps beginners learn layout creation, flexbox usage, and card design.
+It also teaches how to structure headings, images, and sections professionally.
+The page is fully responsive for basic screen sizes using simple CSS rules.
+You can add more sections later like reviews, footer, or contact form.
